@@ -1,6 +1,7 @@
 {
   "name": "openboards",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Clean-room, self-hostable single-binary implementation of Vercel Boards",
   "bin": {
     "openboards": "bin/ob.js",
